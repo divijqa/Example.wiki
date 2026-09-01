@@ -1,5 +1,4 @@
-# Example - Selenium Test Automation
-## Java-based UI test automation framework built with Selenium WebDriver and Maven.
+### Example - Selenium Test Automation
 ### │
 ### ├── Overview
 ### ├── Architecture
